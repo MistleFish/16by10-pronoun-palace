@@ -1,0 +1,9 @@
+{
+	"id": "sixteenbyten",
+	"packs":[
+		{
+			"path":"16by10fix.pck",
+			"override":true
+		}
+	]
+}

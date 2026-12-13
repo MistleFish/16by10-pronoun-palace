@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ctillk6xva3bq"]
+
+[ext_resource type="Script" uid="uid://dxrnh6fvtdkg8" path="res://mods/sixteenbyten/mod.gd" id="1_xk0n0"]
+
+[node name="Mod" type="Node" unique_id=2060193438]
+script = ExtResource("1_xk0n0")
