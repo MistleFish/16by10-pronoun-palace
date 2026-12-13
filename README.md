@@ -1,3 +1,5 @@
+# WHAT IS THIS FOR?  
+Pronoun palace only runs in 16:9. steam deck is 16:10. this causes black bars, which this mod removes!  
 # USAGE:  
 unzip the release folder into your mods folder (should in this case result in a folder named `sixteenbyten` being inside the `mods` folder.)  
 
